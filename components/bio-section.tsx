@@ -15,11 +15,11 @@ export function BioSection() {
           in the real world.
         </p>
         <p>
-          I enjoy working multiple hats and managing risk, I believe
+          I enjoy wearing multiple hats and managing risk, I believe
           having your skin-in-the-game is the fastest and the best way
           to truly learn about how ideas and people fit into the real 
-          word. Coming from someone like me, this is not just talk but
-          my whole life is a testament to this.
+          word. These are not empty words,
+          my post-adulthood life is a testament to this.
 
         </p>
       </div>

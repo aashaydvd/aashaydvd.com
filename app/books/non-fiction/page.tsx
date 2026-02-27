@@ -34,6 +34,22 @@ const categories: BookCategory[] = [
       { title: "A Brief History of Intelligence", author: "Max Bennett", slug: "a-brief-history-of-intelligence" },
     ],
   },
+    {
+    label: "ai/ml",
+    books: [
+      { title: "Genius Makers", author: "Cade Metz", slug: "genius-makers" },
+    ],
+  },
+    {
+    label: "Journalism, Essays, and Autobiographical Accounts",
+    books: [
+      { title: "The Road to Wigan Pier", author: "George Orwell", slug: "the-road-to-wigan-pier" },
+      { title: "Down and Out In Paris and London", author: "George Orwell", slug: "down-and-out-in-paris-and-london" },
+      { title: "The Unicorn and the Lion", author: "George Orwell", slug: "the-unicorn-and-the-lion" },
+
+
+    ],
+  },
 ]
 
 export default function NonFictionPage() {

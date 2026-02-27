@@ -47,28 +47,13 @@ export default function InstaLearnPage() {
           {/* Body */}
           <article className="flex flex-col gap-6 text-sm text-foreground leading-relaxed">
             <p>
-              I started{" "}
-              <a
-                href="https://instalearnapp.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors"
-              >
+              I started
                 InstaLearn
-              </a>{" "}
               in November 2025 with Anuj, who is from an L&D background. I
-              believe{" "}
-              <a
-                href="https://instalearnapp.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors"
-              >
+              believe
                 InstaLearn
-              </a>{" "}
               is a great bet for the following reasons:
             </p>
-
             <ul className="flex flex-col gap-4 pl-1">
               <li className="flex items-baseline gap-2">
                 <span className="font-mono text-xs text-muted-foreground select-none">*</span>
@@ -93,15 +78,8 @@ export default function InstaLearnPage() {
             </ul>
 
             <p>
-              So we built{" "}
-              <a
-                href="https://instalearnapp.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors"
-              >
+              So we built
                 InstaLearn
-              </a>
               , which aims to combine AI-driven microlearning with social
               learning, so training spreads through teams the way information
               spreads on WhatsApp.
@@ -109,6 +87,9 @@ export default function InstaLearnPage() {
           </article>
 
           <hr className="border-border" />
+
+          
+
 
           {/* Footer */}
           <footer className="pb-8">

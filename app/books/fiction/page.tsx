@@ -21,17 +21,25 @@ interface BookCategory {
 
 const categories: BookCategory[] = [
   {
-    label: "History",
+    label: "Russian Literature",
     books: [
       { title: "The Idiot", author: "Fyodor Dostoyevsky", slug: "the-idiot" },
       { title: "Crime and Punishment", author: "Fyodor Dostoyevsky", slug: "crime-and-punishment" },
     ],
   },
   {
-    label: "Neuroscience",
+    label: "Latin American",
     books: [
-      { title: "Models of the Mind", author: "Grace Lindsay", slug: "models-of-the-mind" },
-      { title: "A Brief History of Intelligence", author: "Max Bennett", slug: "a-brief-history-of-intelligence" },
+      { title: "One Hundred Years Of Solitude", author: "Gabriel Garcia Marquez", slug: "one-hundred-years-of-solitude" },
+    ],
+  },
+ {
+        label: "British",
+    books: [
+      { title: "1984", author: "George Orwell", slug: "1984" },
+      { title: "Animal Farm", author: "George Orwell", slug: "animal-farm" },
+
+
     ],
   },
 ]

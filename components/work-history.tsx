@@ -34,6 +34,21 @@ const workHistory: WorkItem[] = [
     description:
       "Ed-tech and language solutions for universities, publishers.",
   },
+  {
+    period: "2023-2024",
+    role: "Research Fellow",
+    company: "IIT Indore Drishti CPS Foundation",
+    description:
+      "R&D for commericial AI Digital Twin projects at IIT Indore",
+  },
+  {
+    period: "2022-2023",
+    role: "Deep Learning and ML Research",
+    company: "Manupatra",
+    description:
+      "Built vectordbs and semantic search engines for scale to power RAG for Manupatra's legal database",
+  },
+  
 ]
 
 export function WorkHistory() {
